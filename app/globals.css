@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 35% 95%;
+    --foreground: 222 30% 15%;
+
+    --card: 40 40% 92%;
+    --card-foreground: 222 30% 15%;
+
+    --popover: 40 40% 92%;
+    --popover-foreground: 222 30% 15%;
+
+    --primary: 222 40% 18%;
+    --primary-foreground: 40 50% 90%;
+
+    --secondary: 40 45% 75%;
+    --secondary-foreground: 222 40% 18%;
+
+    --muted: 40 30% 88%;
+    --muted-foreground: 222 15% 45%;
+
+    --accent: 12 90% 53%;
+    --accent-foreground: 40 50% 95%;
+
+    --destructive: 12 85% 50%;
+    --destructive-foreground: 40 50% 95%;
+
+    --border: 40 25% 82%;
+    --input: 40 25% 86%;
+    --ring: 12 90% 53%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222 40% 10%;
+    --foreground: 40 50% 92%;
+
+    --card: 222 38% 14%;
+    --card-foreground: 40 50% 92%;
+
+    --popover: 222 38% 14%;
+    --popover-foreground: 40 50% 92%;
+
+    --primary: 222 45% 22%;
+    --primary-foreground: 40 55% 88%;
+
+    --secondary: 40 40% 68%;
+    --secondary-foreground: 222 40% 15%;
+
+    --muted: 222 35% 18%;
+    --muted-foreground: 40 30% 70%;
+
+    --accent: 12 88% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 12 85% 58%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 30% 25%;
+    --input: 222 35% 20%;
+    --ring: 12 88% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply backdrop-blur-md bg-[#E5D4B6]/80 dark:bg-[#1C223A]/80;
+    box-shadow: 0 8px 32px 0 rgba(28, 34, 58, 0.15);
+  }
+
+  .gradient-border {
+    border-image: linear-gradient(
+        135deg,
+        hsl(var(--primary)),
+        hsl(var(--secondary))
+      )
+      1;
+  }
+
+  .warm-gradient {
+    @apply bg-gradient-to-br from-[#E5D4B6] to-[#F4E8D8];
+  }
+
+  .dark .warm-gradient {
+    @apply bg-gradient-to-br from-[#2A3150] to-[#1C223A];
+  }
+
+  .navy-gradient {
+    @apply bg-gradient-to-br from-[#1C223A] to-[#2A3150];
+  }
+
+  .dark .navy-gradient {
+    @apply bg-gradient-to-br from-[#1C223A] to-[#14192B];
+  }
+
+  .accent-glow {
+    box-shadow: 0 4px 20px rgba(244, 78, 28, 0.3);
+  }
+
+  .dark .accent-glow {
+    box-shadow: 0 4px 20px rgba(244, 78, 28, 0.4);
+  }
+}
