@@ -2,6 +2,10 @@
 
 An intelligent medical report analysis application powered by AI that helps users understand their clinical reports and get personalized medical insights using RAG (Retrieval-Augmented Generation) technology.
 
+## Demo
+
+![Demo Image](/demo.png)
+
 ## 🌟 Features
 
 ### 📋 Medical Report Upload & Extraction
